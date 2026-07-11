@@ -1,0 +1,6 @@
+{
+  "name": "Student Performance Predictor",
+  "description": "An academic project to analyze and predict student performance using a linear regression model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
